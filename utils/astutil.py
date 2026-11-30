@@ -21,7 +21,7 @@ try:
     from tree_sitter import Language, Parser
 except ImportError as exc:  # pragma: no cover - 环境缺依赖时给出明确说明
     raise ImportError(
-        "缺少 tree-sitter。请先运行：python3 -m pip install -r requirements.txt"
+        "缺少 tree-sitter。请在仓库根目录运行 uv sync --locked，再用 uv run lab.py --help 查看实验命令。"
     ) from exc
 
 # 比较符会被 search / template / synth 换成同组里的另一个。

@@ -1,4 +1,4 @@
-"""IntroClass 中位数作业。测试命令：python3 -m cases test median cases/median/median.cpp"""
+"""IntroClass 中位数作业。测试命令：uv run -m cases test median cases/median/median.cpp"""
 
 from pathlib import Path
 

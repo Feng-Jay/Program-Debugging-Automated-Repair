@@ -1,6 +1,6 @@
 """ConDefects 里的 AtCoder ABC308 A。测试命令：
 
-    python3 -m cases test scheme cases/scheme/abc308a.cpp
+    uv run -m cases test scheme cases/scheme/abc308a.cpp
 """
 
 from pathlib import Path

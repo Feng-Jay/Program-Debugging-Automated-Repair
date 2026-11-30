@@ -1,4 +1,4 @@
-"""模板式修复（python3 lab.py template <案例>）。
+"""模板式修复（uv run lab.py template <案例>）。
 
 先看 run()，再看三条模板：
   relop_template         把一处关系运算符换成另一种

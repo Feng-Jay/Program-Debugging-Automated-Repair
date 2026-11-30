@@ -1,6 +1,6 @@
 """分数线例子，用来检查修复方法能否泛化。测试命令：
 
-    python3 -m cases test cutoff cases/cutoff/cutoff.cpp
+    uv run -m cases test cutoff cases/cutoff/cutoff.cpp
 """
 
 from pathlib import Path

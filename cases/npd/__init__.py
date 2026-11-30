@@ -1,4 +1,4 @@
-"""按名字查分数。测试命令：python3 -m cases test npd cases/npd/npd.cpp"""
+"""按名字查分数。测试命令：uv run -m cases test npd cases/npd/npd.cpp"""
 
 from pathlib import Path
 

@@ -1,4 +1,4 @@
-"""基于模型的修复（python3 lab.py prompt / llm <案例>）。
+"""基于模型的修复（uv run lab.py prompt / llm <案例>）。
 
 先看 prompt()：把题目、失败现象、测试和源码写成一段文字。
 show() 把这段文字打印并保存。run() 才可能发起真实请求。
@@ -117,10 +117,10 @@ def run(case_name: str = "median", loc: Localization | None = None) -> bool:
             else:
                 log.emit(f"定位：{loc.summary()}")
             log.emit("没有 DEEPSEEK_API_KEY 或 OPENAI_API_KEY，没有发请求。")
-            log.emit(f"提示在：python3 lab.py prompt {case_name}")
+            log.emit(f"提示在：uv run lab.py prompt {case_name}")
             log.emit(
                 "export DEEPSEEK_API_KEY='你的密钥'\n"
-                f"python3 lab.py llm {case_name}"
+                f"uv run lab.py llm {case_name}"
             )
             return False
         if loc is None:

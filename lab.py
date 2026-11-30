@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run
 """课堂入口。
 
 list / verify 转去执行案例命令。verify 会把要测的文件传给 test。

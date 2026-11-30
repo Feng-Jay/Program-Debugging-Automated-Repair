@@ -1,4 +1,4 @@
-"""按下标查分数。测试命令：python3 -m cases test oob cases/oob/oob.cpp"""
+"""按下标查分数。测试命令：uv run -m cases test oob cases/oob/oob.cpp"""
 
 from pathlib import Path
 

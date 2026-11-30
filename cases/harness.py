@@ -1,8 +1,8 @@
-"""编译并运行一个 C++ 文件。只给 `python3 -m cases` 用。
+"""编译并运行一个 C++ 文件。只给 `uv run -m cases` 用。
 
 测试使用示例:
 
-    python3 -m cases test cutoff 补丁.cpp
+    uv run -m cases test cutoff 补丁.cpp
 """
 
 import os

@@ -1,4 +1,4 @@
-"""约束式修复（python3 lab.py synth <案例>）。
+"""约束式修复（uv run lab.py synth <案例>）。
 
 先看 run()，再看这三个函数：
   describe_holes   洞在第几行：缺 else、比较运算、局部变量

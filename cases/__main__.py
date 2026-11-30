@@ -1,10 +1,10 @@
 """案例命令，用法类似 Defects4J：一条命令做一件事，用退出码表示成败。
 
-    python3 -m cases list
-    python3 -m cases info cutoff
-    python3 -m cases test cutoff cases/cutoff/cutoff.cpp
-    python3 -m cases test cutoff cases/cutoff/cutoff.fixed.cpp
-    python3 -m cases test cutoff --few my_cutoff.cpp
+    uv run -m cases list
+    uv run -m cases info cutoff
+    uv run -m cases test cutoff cases/cutoff/cutoff.cpp
+    uv run -m cases test cutoff cases/cutoff/cutoff.fixed.cpp
+    uv run -m cases test cutoff --few my_cutoff.cpp
 """
 
 from pathlib import Path
@@ -16,7 +16,7 @@ from cases import ALL
 from cases import harness
 
 HELP = """\
-用法：python3 -m cases <命令> <案例> [参数]
+用法：uv run -m cases <命令> <案例> [参数]
 
 命令：
   list                              列出全部案例
@@ -27,13 +27,13 @@ HELP = """\
                                     --quiet 不打印每一条，调用方只看退出码
 
 例子：
-  python3 -m cases test cutoff cases/cutoff/cutoff.cpp
-  python3 -m cases test cutoff cases/cutoff/cutoff.fixed.cpp
-  python3 -m cases test median cases/median/median.cpp
-  python3 -m cases test scheme cases/scheme/abc308a.cpp
-  python3 -m cases test npd cases/npd/npd.cpp
-  python3 -m cases test oob cases/oob/oob.cpp
-  python3 -m cases test cutoff cases/cutoff/cutoff.cpp
+  uv run -m cases test cutoff cases/cutoff/cutoff.cpp
+  uv run -m cases test cutoff cases/cutoff/cutoff.fixed.cpp
+  uv run -m cases test median cases/median/median.cpp
+  uv run -m cases test scheme cases/scheme/abc308a.cpp
+  uv run -m cases test npd cases/npd/npd.cpp
+  uv run -m cases test oob cases/oob/oob.cpp
+  uv run -m cases test cutoff cases/cutoff/cutoff.cpp
 
 退出码：0 测试通过，1 失败，2 命令写错。
 """

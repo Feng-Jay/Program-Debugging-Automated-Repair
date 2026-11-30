@@ -2,7 +2,7 @@
 
 修复方法不要自己编译。这里只执行：
 
-    python3 -m cases test <案例> [--few] --quiet <文件.cpp>
+    uv run -m cases test <案例> [--few] --quiet <文件.cpp>
 
 退出码 0 算通过。少量测试和完整测试的差别由案例自己的 FEW_TESTS 决定。
 """

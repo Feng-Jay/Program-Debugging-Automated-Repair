@@ -5,7 +5,7 @@
 
 就是：
 
-    python3 -m cases test cutoff --quiet patch.c
+    uv run -m cases test cutoff --quiet patch.c
 
 退出码 0 表示通过。修复演示据此判断补丁，不再调用编译或比对函数。
 """

@@ -1,4 +1,4 @@
-"""搜索式修复（python3 lab.py search <案例>）。
+"""搜索式修复（uv run lab.py search <案例>）。
 
 先看 run()，再看三个生成补丁的函数：
   op_replacements    把一处比较符换成另一种
