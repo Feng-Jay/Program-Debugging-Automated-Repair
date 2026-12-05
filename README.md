@@ -244,7 +244,13 @@ sudo pacman -S gcc
 winget install --id astral-sh.uv -e
 ```
 
-尚未安装 C++ 编译器的同学，可以安装 [LLVM](https://releases.llvm.org/)（`winget install LLVM.LLVM`）或 [WinLibs](https://winlibs.com/)（提供 `g++`），并将编译器路径加入 `PATH`。
+尚未安装 C++ 编译器的同学，可以安装 [LLVM](https://releases.llvm.org/)（`winget install LLVM.LLVM`）或 [WinLibs](https://winlibs.com/)（提供 `g++`），并将编译器路径加入 `PATH`:
+
+```powershell
+// 以winget install LLVM.LLVM为例，需要在PATH中添加如下环境变量
+";C:\Program Files\LLVM\bin"
+clang++ --version
+```
 
 **已有 MinGW-w64 的同学**可先用现有工具链测试兼容性。在仓库根目录打开 PowerShell，检查编译器并运行验证命令：
 
